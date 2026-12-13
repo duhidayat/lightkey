@@ -123,3 +123,4 @@ Some programs use custom input controls that block external prediction overlays.
 Lightkey is a product of Lightkey Implications. Windows is a trademark of Microsoft Corporation. Feature names, menus, and file formats referenced here reflect the current Windows release and may differ in earlier builds.
 
 <!-- m:fd59d15fc9 -->
+
